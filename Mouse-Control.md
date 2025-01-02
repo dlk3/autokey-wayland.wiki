@@ -136,7 +136,7 @@ subprocess.run(["xdotool", "mousedown", "1"])
 ************************************************************************
 
 ## See also
-* There are some mouse examples that inspired the examples above on the "API Examples" page in the AutoKey wiki: [https://github.com/autokey/autokey/wiki/API-Examples#mouse](https://github.com/autokey/autokey/wiki/API-Examples#mouse)
+* There are some mouse examples that inspired the examples above on the "API Examples" page in the AutoKey wiki: [API-Examples#mouse](API-Examples#mouse)
 * See also the [mouse API](https://autokey.github.io/api/mouse.html)
 
 ************************************************************************

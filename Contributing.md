@@ -16,16 +16,16 @@
 ## Introduction
 This project welcomes all sorts of help. Below are a few suggestions to get started:
 
-* Adding to or editing the [documentation](https://github.com/autokey/autokey/wiki/Documentation).
+* Adding to or editing the [documentation](Documentation).
 * Adding to or editing the [wiki](https://github.com/autokey/autokey/wiki) with documentation, example scripts, workflow ideas, and other content.
-* Answering questions and contributing to discussions in places like [Google Groups](https://github.com/autokey/autokey/wiki/Google-Groups), [Reddit](https://github.com/autokey/autokey/wiki/Reddit), and [Stack Exchange](https://github.com/autokey/autokey/wiki/StackExchange) that let other users and developers know we exist.
+* Answering questions and contributing to discussions in places like [Google Groups](Google-Groups), [Reddit](Reddit), and [Stack Exchange](StackExchange) that let other users and developers know we exist.
 * [Contributing code](https://github.com/autokey/autokey/blob/develop/CONTRIBUTORS.rst) by adding new features, updating existing code, or fixing [issues](https://github.com/autokey/autokey/issues).
 * Finding anything you feel you can change in the AutoKey project and making the change yourself.
-* Providing user [community](https://github.com/autokey/autokey/wiki/Community) support, feedback, and general participation.
-* Sharing your expertise with CI, CD, git, GitHub, Python, etc., in our [community](https://github.com/autokey/autokey/wiki/Community).
+* Providing user [community](Community) support, feedback, and general participation.
+* Sharing your expertise with CI, CD, git, GitHub, Python, etc., in our [community](Community).
 * Signing up with CodeTriage to receive a daily email with a link to an open AutoKey issue that needs help: [![Open Source Helpers](https://www.codetriage.com/autokey/autokey/badges/users.svg)](https://www.codetriage.com/autokey/autokey).
 * Submitting [feature requests and/or bug reports](https://github.com/autokey/autokey/issues).
-* Testing and recreating [issues](https://github.com/autokey/autokey/issues) in various [distributions](https://github.com/autokey/autokey/wiki/Current-Linux-distributions-shipping-AutoKey).
+* Testing and recreating [issues](https://github.com/autokey/autokey/issues) in various [distributions](Current-Linux-distributions-shipping-AutoKey).
 * Testing [changes](https://github.com/autokey/autokey/pulls), [new features](https://github.com/autokey/autokey/blob/develop/new_features.rst), [betas](https://github.com/autokey/autokey/releases?q=beta&expanded=true), and [new releases](https://github.com/autokey/autokey/releases).
 * Writing articles about AutoKey.
 
@@ -78,6 +78,6 @@ When a person who offered a reward gets a notification that the issue has been s
 1. Verify that the pull request satisfies the reward. Below are some things to consider when doing this:
    * Check whether or not the name of the pull request's author matches that of the claimant.
    * Check whether or not the pull request has been merged.
-   * Test out the code for that pull request to see if the issue has been solved by [cloning the pull request](https://github.com/autokey/autokey/wiki/GitHub-Cheat-Sheet#local---clone-a-pull-request) and [running the clone](https://github.com/autokey/autokey/wiki/GitHub-Cheat-Sheet#local---run-a-clone).
+   * Test out the code for that pull request to see if the issue has been solved by [cloning the pull request](GitHub-Cheat-Sheet#local---clone-a-pull-request) and [running the clone](GitHub-Cheat-Sheet#local---run-a-clone).
    * Consider whether you, the donor, are satisfied with the resolution of the issue.  If you have concerns, document them in the issue's comments section.
 2. Use the dashboard on the [Opire website](https://app.opire.dev/) to pay the full reward amount to the developer directly via [Stripe](https://stripe.com/payments/payment-methods). Note that the total cost will consist of the reward amount plus the Stripe fee ($0.85 + 5.25%) and the Opire fee (4% of the reward) for handling the transaction.

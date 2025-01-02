@@ -22,7 +22,7 @@ If you don't already have AutoKey installed:
 2. Install the Qt version by typing this command in a terminal window in any directory:\
 ```sudo apt install autokey-qt```
 
-    🟥 **Important:** _If you'd rather not install AutoKey and would like to just install the AutoKey beta, you'll want to check that you have all of the [dependencies](https://github.com/autokey/autokey/wiki/Installing#dependencies) needed by the beta before moving forward._
+    🟥 **Important:** _If you'd rather not install AutoKey and would like to just install the AutoKey beta, you'll want to check that you have all of the [dependencies](Installing#dependencies) needed by the beta before moving forward._
 
 ### Install pip
 1. Install pip3 by typing this command in a terminal window in any directory:\
@@ -109,5 +109,5 @@ If you'd like to be notified of beta releases automatically, choose **Notificati
 3. If you've created any shortcuts in your menu, on your desktop, taskbar, panel, etc., you'll want to remove those as well.
 
 ### Having trouble installing AutoKey beta?
-* Get information on pip dependencies, etc., here: [https://github.com/autokey/autokey/wiki/Installing#pip-installation](https://github.com/autokey/autokey/wiki/Installing#pip-installation)
+* Get information on pip dependencies, etc., here: [Installing#pip-installation](Installing#pip-installation)
 * See the pip man page here: [http://manpages.ubuntu.com/manpages/bionic/man1/pip.1.html](http://manpages.ubuntu.com/manpages/bionic/man1/pip.1.html)

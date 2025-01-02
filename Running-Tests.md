@@ -11,7 +11,7 @@ Running the test suite is integrated into `setup.py`. The tests can be run by ex
 You can try out the code by cloning it and testing it locally on your machine without having to install it. This is a great way to help the developers when they've created new features or fixed issues and would like feedback from users. It's also a great way to test out your own code if you'd like to do some AutoKey developing of your own.
 
 1. Prepare your system before cloning:
-   1. **Important** - Make sure that AutoKey is or was [installed](https://github.com/autokey/autokey/wiki/Installing) on your computer (from your distribution's package manager, etc.) so that you'll already have all of its dependencies.
+   1. **Important** - Make sure that AutoKey is or was [installed](Installing) on your computer (from your distribution's package manager, etc.) so that you'll already have all of its dependencies.
    2. **Optional** - Configure **git** on your system:
       * Configure your git username by replacing **John** with your username: `git config --global user.name "John"`
       * Configure your git user email by replacing John Doe's email address with yours: `git config --global user.email "john.doe@example.com"`

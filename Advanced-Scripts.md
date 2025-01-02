@@ -36,7 +36,7 @@
 ## Introduction
 This page contains user-contributed scripts to demonstrate the **advanced** capabilities of AutoKey's scripting service.
 
-Feel free to use the scripts presented for your own purposes. However, if you significantly modify them or come up with something new as a result of using them, please post them in [one of our community platforms](https://github.com/autokey/autokey/wiki/Community) so one of the wiki moderators can add them here for all to benefit.
+Feel free to use the scripts presented for your own purposes. However, if you significantly modify them or come up with something new as a result of using them, please post them in [one of our community platforms](Community) so one of the wiki moderators can add them here for all to benefit.
 
 Note:
 Abbreviations only make sense if one remembers them. A good scheme is an abbreviation followed by an "#". This will make sure, that the substitution does NOT take place, when the abbreviation is typed a part of a word. If one has to think about what the abreviation was longer than it would take to type the full text the abbreviation is obsolet cause consuming more time than typing directly. 
@@ -1368,7 +1368,7 @@ When you run the second AutoKey script, the function in the first AutoKey script
 * Description: Allows to create a recipe automatically for use with [The Kabbalah Block](https://www.curseforge.com/minecraft/mc-mods/the-kabbalah-block) Mod where Extended Crafting mod is also available.
 * License: MIT
 
-See the script [here](https://github.com/autokey/autokey/wiki/Recipe-Builder-for-Minecraft-and-Extended-Crafting-if-using-The-Kabbalah-Block-Mod).
+See the script [here](Recipe-Builder-for-Minecraft-and-Extended-Crafting-if-using-The-Kabbalah-Block-Mod).
 
 
 

@@ -2,10 +2,10 @@ AutoKey offers several API-supported special keys for use in your phrases or scr
 
 ***
 ## Table of Contents
-* [API-supported special keys](https://github.com/autokey/autokey/wiki/Special-Keys#api-supported-special-keys)
-* [Customized special keys](https://github.com/autokey/autokey/wiki/Special-Keys#customized-special-keys)
-* [Using special keys](https://github.com/autokey/autokey/wiki/Special-Keys#customized-special-keys)
-* [See also](https://github.com/autokey/autokey/wiki/Special-Keys/#see-also)
+* [API-supported special keys](Special-Keys#api-supported-special-keys)
+* [Customized special keys](Special-Keys#customized-special-keys)
+* [Using special keys](Special-Keys#customized-special-keys)
+* [See also](Special-Keys/#see-also)
 ***
 
 # API-supported special keys
@@ -89,7 +89,7 @@ There are several ways to add special keys to your phrases or scripts:
 
 * To use special keys in a phrase, insert their strings anywhere.
 
-* To use a special keys in a script, use their strings with any of AutoKey's several [Keyboard API calls](https://github.com/autokey/autokey/wiki/API-Examples#keyboard). Some examples:
+* To use a special keys in a script, use their strings with any of AutoKey's several [Keyboard API calls](API-Examples#keyboard). Some examples:
   * The **press_key** and **release_key** API calls can be used to press and release one key (the right Shift key in this example):
     ```python
     keyboard.press_key("<code62>")
@@ -110,6 +110,6 @@ There are several ways to add special keys to your phrases or scripts:
       ```
   
 # See also
-* For more information on key combinations, see the [Key Combinations](https://github.com/autokey/autokey/wiki/Key-Combinations) page.
-* For more information on the keyboard API calls, see the [Keyboard](https://github.com/autokey/autokey/wiki/API-Examples#keyboard) section of the API wiki page.
+* For more information on key combinations, see the [Key Combinations](Key-Combinations) page.
+* For more information on the keyboard API calls, see the [Keyboard](API-Examples#keyboard) section of the API wiki page.
 * For more information on the NP_BEGIN key, see this [StackOverflow](https://stackoverflow.com/questions/25259852/what-is-the-begin-key) page.

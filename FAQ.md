@@ -65,7 +65,7 @@ dbus-send --session --type=method_call --dest="org.autokey.Service" "/AppService
 No. There are similar alternatives on Windows, like [PhraseExpress](http://www.phraseexpress.com/) and [AutoHotKey](http://www.autohotkey.com/). For an alternative that both uses Python and is free on Github, there's [Pywinauto](https://github.com/pywinauto/pywinauto).
 
 ### What are the dependency packages for AutoKey?
-An overview of the dependencies can be found in the [Dependencies](https://github.com/autokey/autokey/wiki/Installing#Dependencies) section of the [Installing](https://github.com/autokey/autokey/wiki/Installing) page.
+An overview of the dependencies can be found in the [Dependencies](Installing#Dependencies) section of the [Installing](Installing) page.
 
 ### What are the trigger characters?
 The default trigger characters are dependent on your locale. They are any characters that are not normally considered part of a word. For English locales, these are characters like Enter (Return), Tab, Space, and punctuation keys, among others.
@@ -102,4 +102,4 @@ When using a text editor, pressing your hotkey or typing your abbreviation (shor
 
 Basically, the keyed shortcut is not removed and the replacement word is not completed. This is an issue with the output arriving at the destination program too soon. It seems to be caused by the `keyboard` module (which we didn't write).
 
-The first thing to try is always to select the **Paste using Ctrl+V** option for your phrases. That fixes most problems and avoids a number of others. If that doesn't work, recode one of your phrases as a script using the [type_slow](https://github.com/autokey/autokey/wiki/Advanced-Scripts#function-to-type-text-slowly) function from our wiki. Try the simple version first (the first one). If you're still having problems, then file an [issue](https://github.com/autokey/autokey/issues) here or reach out to our community on [Gitter](https://gitter.im/autokey/autokey) with the details of what you tried and we'll try to find another solution.
+The first thing to try is always to select the **Paste using Ctrl+V** option for your phrases. That fixes most problems and avoids a number of others. If that doesn't work, recode one of your phrases as a script using the [type_slow](Advanced-Scripts#function-to-type-text-slowly) function from our wiki. Try the simple version first (the first one). If you're still having problems, then file an [issue](https://github.com/autokey/autokey/issues) here or reach out to our community on [Gitter](https://gitter.im/autokey/autokey) with the details of what you tried and we'll try to find another solution.

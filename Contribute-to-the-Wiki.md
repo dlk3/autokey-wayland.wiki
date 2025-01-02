@@ -128,4 +128,4 @@ If a wiki page you'd like to find (perhaps one you recently created) isn't liste
 Use the text box in the upper-left corner of the [https://github.com/autokey/autokey/search?type=wikis](https://github.com/autokey/autokey/search?type=wikis) page to search this wiki.
 
 ## See also
-* See also the [Contributing Code](https://github.com/autokey/autokey/wiki/Contributing-code) page for contributing code to the AutoKey project.
+* See also the [Contributing Code](Contributing-code) page for contributing code to the AutoKey project.

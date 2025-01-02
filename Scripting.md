@@ -11,10 +11,10 @@
 AutoKey scripts accept most Python code. AutoKey also offers some custom API functions that can be used in scripts. For specific details on the custom functions available to AutoKey scripts, see the [API reference](https://autokey.github.io/api.html).
 
 # Example scripts #
-You can find several pages of example scripts and user-contributed scripts on the [Example Scripts](https://github.com/autokey/autokey/wiki/Example-Scripts) page as a demonstration of some of the basic and advanced capabilities of AutoKey's scripting service.
+You can find several pages of example scripts and user-contributed scripts on the [Example Scripts](Example-Scripts) page as a demonstration of some of the basic and advanced capabilities of AutoKey's scripting service.
 
 # Contributing scripts #
-Feel free to use the scripts for your own purposes. However, if you significantly modify them or come up with something new as a result of using them, please post them in [one of our community platforms](https://github.com/autokey/autokey/wiki/Community) so one of the wiki moderators can add them here for all to benefit.
+Feel free to use the scripts for your own purposes. However, if you significantly modify them or come up with something new as a result of using them, please post them in [one of our community platforms](Community) so one of the wiki moderators can add them here for all to benefit.
 
 All submitted scripts are publicly licensed as [GNU GPL v3](http://www.gnu.org/licenses/gpl.html)
 

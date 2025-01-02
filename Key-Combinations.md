@@ -182,6 +182,6 @@ In Linux, you can run the ```xev``` command in a terminal window and then press 
 ***
 
 ## See also:
-See also the [Emitting Keyboard Events](https://github.com/autokey/autokey/wiki/Emitting-Keyboard-Events) page, which provides some related information not included here.
+See also the [Emitting Keyboard Events](Emitting-Keyboard-Events) page, which provides some related information not included here.
 
 ***

@@ -49,7 +49,7 @@ Either use the supplied Debian packages attached to the GitHub release, or build
 Using the pre-built packages:\
 Chose the GUI you want and then download the `autokey-common_${VERSION}_all.deb` package plus the chosen frontend package (`autokey-gtk_${VERSION}_all.deb` or `autokey-qt_${VERSION}_all.deb`) to a directory on your system.
 
-Building your own packages is described on [this](https://github.com/autokey/autokey/wiki/Packaging) page.
+Building your own packages is described on [this](Packaging) page.
 
 After you obtained the Debian packages, open a terminal at the directory containing the packages and use the following commands to install the packages:
 
@@ -127,7 +127,7 @@ If you are using a distribution other than those listed above or if you want to 
 
 Or to install a beta release: `pip3 install --pre autokey`
 
-Step-by-step instructions for installing the beta from pip in Ubuntu or Kubuntu can be found [here](https://github.com/autokey/autokey/wiki/AutoKey-beta-from-pip-in-Ubuntu-or-Kubuntu).
+Step-by-step instructions for installing the beta from pip in Ubuntu or Kubuntu can be found [here](AutoKey-beta-from-pip-in-Ubuntu-or-Kubuntu).
 
 This assumes you have Python version 3.7 or higher installed.
 
