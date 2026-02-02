@@ -20,8 +20,8 @@ First step, you need the names of the devices you want to add.  When AutoKey is 
         Sleep Button
         Power Button
         Power Button
-        Logitech K330
-        Logitech ERGO M575
+        Logitech K270
+        Logitech MX ERGO
         PC Speaker
         Eee PC WMI hotkeys
         HDA NVidia HDMI/DP,pcm=3
@@ -49,9 +49,9 @@ The Logitech K400 is a USB keyboard that I don't always have attached to the sys
 Now, when I restart AutoKey I see this in the log:
 
     2025-01-01 17:15:27,125 DEBUG - autokey.uinput_interface - I grabbed these devices from that list: 
-            Logitech K330
+            Logitech K270
             Logitech K400
-            Logitech ERGO M575
+            Logitech MX ERGO
 
 AutoKey has recognized and "grabbed" all my input devices.
 
