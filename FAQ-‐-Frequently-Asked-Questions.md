@@ -5,10 +5,10 @@ AutoKey's documentation resides in the [official project's wiki](https://github.
 ## Attaching an AutoKey debug log to a problem (Issue) report
 
 Whenever you report a problem, you should include a debug log in the problem report.  To generate a debug log:
- - [ ] Stop AutoKey,
  - [ ] Erase the existing log file: <code>~/.local/autokey/autokey.log</code>,
  - [ ] Start AutoKey with the "-v" command line option,
  - [ ] Perform whatever actions are required to recreate the problem,
- - [ ] If these actions involved typing any personally identifiable information, or any passwords, edit the <code>~/.local/share/autokey/autokey.log</code> file to remove this information,
+ - [ ] Stop AutoKey,
+ - [ ] If the actions you performed involved typing any personally identifiable information, or any passwords, edit the <code>~/.local/share/autokey/autokey.log</code> file to remove this information,
  - [ ] Drag and drop the <code>~/.local/share/autokey/autokey.log</code> file into the problem report.
  
