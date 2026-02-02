@@ -1,8 +1,8 @@
-# How Do I Use AutoKey?
+## How Do I Use AutoKey?
 
 AutoKey's documentation resides in the [official project's wiki](https://github.com/autokey/autokey/wiki).  Please see that wiki for any "how to" questions.
 
-# Attaching an AutoKey debug log to a problem (Issue) report
+## Attaching an AutoKey debug log to a problem (Issue) report
 
 Whenever you report a problem, you should include a debug log in the problem report.  To generate a debug log:
  - [ ] Stop AutoKey,
