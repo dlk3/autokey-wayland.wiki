@@ -10,6 +10,6 @@ Whenever you report a problem, you should include a debug log in the problem rep
  - [ ] Start AutoKey with the "-v" command line option,
  - [ ] Perform whatever actions are required to recreate the problem,
  - [ ] Stop AutoKey,
- - [ ] If the actions you performed involved typing any personally identifiable information, or any passwords, edit the <code>~/.local/share/autokey/autokey.log</code> file to remove this information,
+ - [ ] If the actions you performed involved typing any personally identifiable information, or any passwords, edit the <code>~/.local/share/autokey/autokey.log</code> file to remove this information.  In debug mode AutoKey logs every keystoke you make,
  - [ ] Drag and drop the <code>~/.local/share/autokey/autokey.log</code> file into the problem report.
  
