@@ -129,7 +129,7 @@ First step, you need the names of the devices you want to add.  When AutoKey is 
         Power Button
         Power Button
         Logitech K270
-        Logitech MX ERGO
+        Logitech MX Ergo
         PC Speaker
         Eee PC WMI hotkeys
         HDA NVidia HDMI/DP,pcm=3
@@ -159,7 +159,7 @@ Now, when I restart AutoKey I see this in the log:
     2025-01-01 17:15:27,125 DEBUG - autokey.uinput_interface - I grabbed these devices from that list: 
             Logitech K270
             Logitech K400
-            Logitech MX ERGO
+            Logitech MX Ergo
 
 AutoKey has recognized and "grabbed" all my input devices.
 
