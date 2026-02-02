@@ -2,7 +2,7 @@
 
 AutoKey's documentation resides in the [official project's wiki](https://github.com/autokey/autokey/wiki).  Please see that wiki for any "how to" questions.  Any additional "how to" questions you may have should be directed to the official project's support channels.
 
-## Attaching an AutoKey debug log to a problem (Issue) report
+## Attaching an AutoKey debug log to a problem (Issues) report
 
 Whenever you report a problem, you should include a debug log in the problem report.  To generate a debug log:
  - [ ] Erase the existing log file: <code>~/.local/autokey/autokey.log</code>,
