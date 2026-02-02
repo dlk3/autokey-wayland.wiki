@@ -118,9 +118,9 @@ cp -vr *.png *.svg Humanity ubuntu-mono-* ~/.local/share/icons/
 ```
 ### 5) AutoKey doesn't see my keyboard/mouse when I'm on Wayland
 
-AutoKey on Wayland tries to attach to all of the keyboards and mice attached to the system.  However, it only recognizes devices that have the word "keyboard" or "mouse" in their names so it may not have recognized your device(s).  You will get an error message from AutoKey if it can't recognize at least one keyboard and one mouse.  This section provides a more detailed explanation of the actions suggested by the error message.
+AutoKey on Wayland tries to connect to all of the keyboards and mice attached to the system.  However, it only recognizes devices that have the word "keyboard" or "mouse" in their names so it may not have recognized your device(s).  You will get an error message from AutoKey if it can't recognize at least one keyboard and one mouse.
 
-To help AutoKey recognize all of the keyboards and mice that you use, you should add the names of the ones that AutoKey missed to the AutoKey configuration file to help it find them next time.
+To help AutoKey recognize all of the keyboards and mice that you use, you should add the names of the ones that AutoKey missed manually in the AutoKey configuration.
 
 First step, you need the names of the devices you want to add.  When AutoKey is run with the "-v" option it outputs a list of all the devices it sees on the system, and the ones that it "grabbed" because it recognized them as keyboards or mice.  On my system that list looks like this:
 ```
@@ -128,8 +128,8 @@ First step, you need the names of the devices you want to add.  When AutoKey is 
         Sleep Button
         Power Button
         Power Button
-        Logitech K330
-        Logitech ERGO M575
+        Logitech K270
+        Logitech MX ERGO
         PC Speaker
         Eee PC WMI hotkeys
         HDA NVidia HDMI/DP,pcm=3
@@ -148,33 +148,21 @@ First step, you need the names of the devices you want to add.  When AutoKey is 
 ```
 In my case, none of my devices have the words "keyboard" or "mouse" in their names so AutoKey wasn't able to recognize and didn't grab anything.  I got an error message saying that AutoKey couldn't find a keyboard device on my system.
 
-To fix this I will update my AutoKey configuration file with the names of the keyboards and mice that AutoKey missed.
+To fix this I will add the names of the keyboards and mice that AutoKey missed to the appropriate fields in the UInput device list in AutoKey's Edit -> Preferences dialog.
 
- 1. I edit ~/.config/autokey/autokey.json and find these elements in the JSON object:
-
-        "keyboard": null,
-        "mouse": null,
-
- 2. I add the names of my unrecognized keyboard and mouse devices.  In my case I have two keyboards so those are added as a list of names in the ```[ "name1", "name2" ]``` format.  I only use one mouse so its name can be entered as a single string.
-
-        "keyboard": [
-            "Logitech K330",
-            "Logitech K400"
-        ],
-        "mouse": "Logitech ERGO M575",
-
-Pay attention to where you put commas in JSON files.  JSON is very picky about that.
+![keyboard-mouse-dialog](https://github.com/user-attachments/assets/166432d9-7c11-42b3-b687-7d3208e8fe71)
 
 The Logitech K400 is a USB keyboard that I don't always have attached to the system, but I include it here so that AutoKey will recognize it when I do plug it in.  AutoKey can recognize new devices when they are plugged into a running system provided it knows their names, or their names have the words "keyboard" or "mouse" in them, same as before.
 
 Now, when I restart AutoKey I see this in the log:
 
     2025-01-01 17:15:27,125 DEBUG - autokey.uinput_interface - I grabbed these devices from that list: 
-            Logitech K330
+            Logitech K270
             Logitech K400
-            Logitech ERGO M575
+            Logitech MX ERGO
 
 AutoKey has recognized and "grabbed" all my input devices.
+
 ### 6) Some of my hotkey definitions changed and I didn't do it
 This version of AutoKey works under both X11 and Wayland.  If you switch back and forth between these two environments, the names used for some of the modifier keys used in hotkey combinations can change and this can mess with your hotkey definitions.  This will eventually get fixed but it won't be a trivial effort.  For now the assumption is that most people will stay in either the X11 or Wayland environments and won't switch back and forth, making this a low-priority issue.  If that's an incorrect assumption, let us know with [a bug report](https://github.com/autokey/autokey/issues/new/choose).
 
