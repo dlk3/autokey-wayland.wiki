@@ -145,7 +145,7 @@ First step, you need the names of the devices you want to add.  When AutoKey is 
 ```
 In my case, none of my devices have the words "keyboard" or "mouse" in their names so AutoKey wasn't able to recognize and didn't grab anything.  I got an error message saying that AutoKey couldn't find a keyboard device on my system.
 
-To fix this I will add the names of the keyboards and mice that AutoKey missed to the appropriate fields in the UInput device list in AutoKey's Edit -> Preferences dialog.
+To fix this I will add the names of the keyboards and mice that AutoKey missed to the appropriate fields in the UInput device list in AutoKey's Edit ⮞ Preferences dialog.
 
 ![keyboard-mouse-dialog](https://github.com/user-attachments/assets/166432d9-7c11-42b3-b687-7d3208e8fe71)
 
