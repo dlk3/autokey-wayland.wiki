@@ -35,7 +35,6 @@ First step, you need the names of the devices you want to add.  When AutoKey is 
         HDA Intel PCH Line Out Surround
         HDA Intel PCH Line Out CLFE
         HDA Intel PCH Front Headphone
-        Logitech K400
 2025-01-01 17:13:02,386 DEBUG - autokey.uinput_interface - I grabbed these devices from that list: 
 ```
 In my case, none of my devices have the words "keyboard" or "mouse" in their names so AutoKey wasn't able to recognize and didn't grab anything.  I got an error message saying that AutoKey couldn't find a keyboard device on my system.
@@ -50,12 +49,11 @@ Now, when I restart AutoKey I see this in the log:
 
     2025-01-01 17:15:27,125 DEBUG - autokey.uinput_interface - I grabbed these devices from that list: 
             Logitech K270
-            Logitech K400
             Logitech MX Ergo
 
 AutoKey has recognized and "grabbed" all my input devices.
 
-## My hotkey definitions changed and I didn't do it
+## My hotkey definitions changed after I installed AutoKey for Wayland and I didn't do it
 This version of AutoKey works under both X11 and Wayland.  If you switch back and forth between these two environments, the names used for some of the modifier keys used in hotkey combinations can change and this can mess with your hotkey definitions.  This will eventually get fixed but it won't be a trivial effort.  For now the assumption is that most people will stay in either the X11 or Wayland environments and won't switch back and forth, making this a low-priority issue.  If that's an incorrect assumption, let us know with [a bug report](https://github.com/dlk3/autokey-wayland/issues/new/choose).
 
 ## Attaching an AutoKey debug log to a problem (Issues) report
