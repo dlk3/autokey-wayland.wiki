@@ -14,11 +14,11 @@ AutoKey packages are available in a COPR repository for currently supported vers
 
 Enable my COPR repository on your system:
 
-        $ sudo dnf copr enable dlk/autokey
+        sudo dnf copr enable dlk/autokey
 
 Install AutoKey:
 
-        $ sudo dnf install autokey-gtk
+        sudo dnf install autokey-gtk
 
 If you have the "official" version of AutoKey installed this will upgrade/replace it.
 
