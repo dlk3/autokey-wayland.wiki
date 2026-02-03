@@ -1,6 +1,6 @@
 ## How Do I Use AutoKey?
 
-AutoKey's documentation resides in the [official project's wiki](https://github.com/autokey/autokey/wiki).  Please see that wiki for any "how to" questions.  Any additional "how to" questions you may have should be directed to the official project's support channels.
+AutoKey's documentation resides in the [official project's wiki](https://github.com/autokey/autokey/wiki).  Please see that wiki for any "how to" questions.  Any additional "how to" questions you may have should be directed to the official project's [support channels](https://github.com/autokey/autokey/wiki/Community).
 
 ## Nothing happens when I start AutoKey
 
