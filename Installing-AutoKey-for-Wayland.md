@@ -1,5 +1,3 @@
-#  Installation AutoKey for Wayland
-
 Wayland support is limited to GNOME-based desktops.  It relies on a custom GNOME Shell extension to provide the information it needs about desktop windows.
 
 This version of AutoKey still supports X11 desktops.  You should be able to switch between Wayland and X11 desktop environments without any problems.  AutoKey looks at the XDG_SESSION_TYPE environment variable to determine whether or not it is running in Wayland.
