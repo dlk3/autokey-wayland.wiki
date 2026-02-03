@@ -26,9 +26,8 @@ If you have the "official" version of AutoKey installed this will upgrade/replac
 
 ## Installing manually from GitHub
 
-### 1) Clone the development version of AutoKey
+### 1) Clone the AutoKey for Wayland repository
 ```
-    #  Clone my AutoKey for Wayland repository
     mkdir -p ~/src
     cd ~/src
     git clone https://github.com/dlk3/autokey-wayland
