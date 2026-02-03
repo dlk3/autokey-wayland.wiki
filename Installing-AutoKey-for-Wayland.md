@@ -12,9 +12,12 @@ Basic testing of this version of AutoKey has been done on:
 
 AutoKey packages are available in a COPR repository for currently supported versions of Fedora. 
 
-Enable my COPR repository and install AutoKey:
+Enable my COPR repository on your system:
 
         $ sudo dnf copr enable dlk/autokey
+
+Install AutoKey:
+
         $ sudo dnf install autokey-gtk
 
 If you have the "official" version of AutoKey installed this will upgrade/replace it.
@@ -26,7 +29,7 @@ If you have the "official" version of AutoKey installed this will upgrade/replac
 
 ### 1) Clone the development version of AutoKey
 ```
-    #  Clone the "wayland" branch from my fork of the AutoKey repository
+    #  Clone my AutoKey for Wayland repository
     mkdir -p ~/src
     cd ~/src
     git clone https://github.com/dlk3/autokey-wayland
