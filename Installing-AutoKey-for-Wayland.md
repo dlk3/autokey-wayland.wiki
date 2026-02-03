@@ -83,7 +83,7 @@ Using a virtual environment is highly recommended to ensure that the modules ins
     cd ~/src/autokey
     pip install -r pip-requirements.txt
 ```
-### 3.6) Run AutoKey
+#### 3.6) Run AutoKey
 ```
     #  Backup your existing autokey configuration files, this new version of autokey will modify them:
     cp -R ~/.config/autokey ~/.config/autokey-backup
