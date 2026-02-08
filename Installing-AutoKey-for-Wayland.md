@@ -6,6 +6,7 @@ Basic testing of this version of AutoKey has been done on:
 - Ubuntu 24.04 (GNOME Shell 46.0) - Wayland and X11
 - Fedora 41 Workstation (GNOME Shell 47.2) - Wayland only, X11 is deprecated in this release
 - Fedora 42 Workstation (GNOME Shell 48.7) - Wayland only
+- Fedora 43 Workstation (GNOME Shell 49.3) - Wayland only
 
 ## Fedora Packages
 
