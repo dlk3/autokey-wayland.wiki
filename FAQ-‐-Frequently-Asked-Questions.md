@@ -20,7 +20,7 @@ First step, you need the find and remember the exact names of the devices you wa
 
 ![edit session](https://github.com/user-attachments/assets/6cbd0f3b-f2da-4606-a8ee-aefa39becc76)
 
-This example demonstrates that the values can be a list of devices enclosed in brackets (<code>[]</code>) or a single device name string.  The Logitech K400 is a USB keyboard that I don't always have attached to the system, but I include it here so that AutoKey will recognize it when I do plug it in.  AutoKey can recognize new devices when they are plugged into a running system provided it knows their names, or their names have the words "keyboard" or "mouse" in them, same as before.
+This example demonstrates that the values can be a list of device names enclosed in brackets (<code>[]</code>) or a single device name as a string.  The Logitech K400 is a USB keyboard that I don't always have attached to the system, but I include it here so that AutoKey will recognize it when I do plug it in.  AutoKey can recognize new devices when they are plugged into a running system provided it knows their names, or their names have the words "keyboard" or "mouse" in them, same as before.
 
 Now, when I restart AutoKey I see this in the log:
 
