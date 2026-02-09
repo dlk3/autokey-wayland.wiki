@@ -42,7 +42,7 @@ If you already have a "production" instance of AutoKey installed on your system 
 ```
 If things go horribly wrong you can always move the backup back into place and return to using your "production" instance.
 ### 1) Clone the AutoKey for Wayland repository locally
-The following commands will download the AutoKey for Wayland code into the ${HOME}/src/autokey-wayland directory on your system:
+The following commands will download the AutoKey for Wayland code into the <code>${HOME}/src/autokey-wayland</code> directory on your system:
 ```
     mkdir -p ~/src
     cd ~/src
@@ -158,7 +158,6 @@ To completely remove a manual installation of Autokey for Wayland:
     find ~/.local/share/icons -iwholename \*/autokey\* -delete
 
     rm -fr ~/src/autokey-wayland
-    gnome-extensions disable autokey-gnome-extension-autokey@autokey
     gnome-extensions uninstall autokey-gnome-extension-autokey@autokey
     sudo rm /etc/udev/rules.d/10-autokey.rules
     sudo usermod -r -G input $(id -un)
