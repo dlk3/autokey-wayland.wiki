@@ -22,12 +22,33 @@ First step, you need the find and remember the exact names of the devices you wa
 
 This example demonstrates that the values can be a list of device names enclosed in brackets (<code>[]</code>) or a single device name as a string.  The Logitech K400 is a USB keyboard that I don't always have attached to the system, but I include it here so that AutoKey will recognize it when I do plug it in.  AutoKey can recognize new devices when they are plugged into a running system provided it knows their names, or their names have the words "keyboard" or "mouse" in them, same as before.
 
-Now, when I restart AutoKey I see this in the log:
-
-    2025-01-01 17:15:27,125 DEBUG - autokey.uinput_interface - I grabbed these devices from that list: 
-            Logitech K270
-            Logitech MX Ergo
-
+Now, when I restart AutoKey I see this in the debug log:
+```
+2026-02-09 12:44:53,562 DEBUG - autokey.uinput_interface - The following devices are available on this system:
+        solaar-keyboard
+        Logitech MX Ergo
+        HDA Intel PCH Front Headphone
+        HDA Intel PCH Line Out CLFE
+        HDA Intel PCH Line Out Surround
+        HDA Intel PCH Line Out Front
+        HDA Intel PCH Line
+        HDA NVidia HDMI/DP,pcm=9
+        HDA NVidia HDMI/DP,pcm=8
+        HDA Intel PCH Front Mic
+        HDA Intel PCH Rear Mic
+        HDA NVidia HDMI/DP,pcm=7
+        HDA NVidia HDMI/DP,pcm=3
+        Logitech K270
+        Eee PC WMI hotkeys
+        PC Speaker
+        Power Button
+        Power Button
+        Sleep Button
+2026-02-09 12:44:53,562 DEBUG - autokey.uinput_interface - I grabbed these devices from that list: 
+        solaar-keyboard
+        Logitech K270
+        Logitech MX Ergo
+```
 AutoKey has recognized and "grabbed" my keyboard and mouse devices.
 
 Once AutoKey is running, the keyboard and mouse device names can be adjusted in AutoKey's Edit ⮞ Preferences dialog.
