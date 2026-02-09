@@ -48,7 +48,7 @@ The following commands will download the AutoKey for Wayland code into the ${HOM
     cd ~/src
     git clone https://github.com/dlk3/autokey-wayland
 ```
-If your systems says that it does not have the <code>git</code> command then do:
+If your system says that it does not have the <code>git</code> command then do:
 
 * On Ubuntu:
 ```
