@@ -8,36 +8,17 @@ When AutoKey starts, it does not open a window unless this is your very first ti
 
 If you are a GNOME desktop user, your desktop may not have a system tray and therefore it will appear that nothing happened when you started AutoKey.  To use AutoKey effectively you should install a GNOME Shell extension that adds a system tray to your desktop.  My personal favorite extension for this purpose is "AppIndicator and KStatusNotifierItem Support by 3v1n0" but there are other choices.  Ubuntu, for example, comes with the "Ubuntu Appindicators" extension already installed so this isn't a problem there.  Go to [https://extensions.gnome.org](https://extensions.gnome.org) to find, install, and manage GNOME Shell extensions on your desktop.
 
-## AutoKey doesn't respond to my my keyboard/mouse
+## AutoKey tells me it can't find my keyboard/mouse
 
-AutoKey on Wayland tries to connect to all of the keyboards and mice attached to the system.  However, it only recognizes devices that have the word "keyboard" or "mouse" in their names so it may not have recognized your device(s).  You will get an error message from AutoKey if it can't recognize at least one keyboard and one mouse.
+AutoKey on Wayland tries to connect to all of the keyboards and mice attached to the system.  However, it only recognizes devices that have the word "keyboard" or "mouse" in their names so it may not have recognized your device(s).  You will get a popup error message from AutoKey if it can't recognize at least one keyboard and one mouse:
 
-To help AutoKey recognize all of the keyboards and mice that you use, you should add the names of the ones that AutoKey missed manually in the AutoKey configuration.
+![popup error message screenshot](https://github.com/user-attachments/assets/c474afaa-dca5-458c-a7db-7e30a56824d2)
 
-First step, you need the names of the devices you want to add.  When AutoKey is run with the "-v" option it outputs a list of all the devices it sees on the system, and the ones that it "grabbed" because it recognized them as keyboards or mice.  On my system that list looks like this:
-```
-2025-01-01 17:13:02,386 DEBUG - autokey.uinput_interface - The following devices are available on this system:
-        Sleep Button
-        Power Button
-        Power Button
-        Logitech K270
-        Logitech MX Ergo
-        PC Speaker
-        Eee PC WMI hotkeys
-        HDA NVidia HDMI/DP,pcm=3
-        HDA NVidia HDMI/DP,pcm=7
-        HDA NVidia HDMI/DP,pcm=8
-        HDA NVidia HDMI/DP,pcm=9
-        HDA Intel PCH Rear Mic
-        HDA Intel PCH Front Mic
-        HDA Intel PCH Line
-        HDA Intel PCH Line Out Front
-        HDA Intel PCH Line Out Surround
-        HDA Intel PCH Line Out CLFE
-        HDA Intel PCH Front Headphone
-2025-01-01 17:13:02,386 DEBUG - autokey.uinput_interface - I grabbed these devices from that list: 
-```
-In my case, none of my devices have the words "keyboard" or "mouse" in their names so AutoKey wasn't able to recognize and didn't grab anything.  I got an error message saying that AutoKey couldn't find a keyboard device on my system.
+As the message says, you should enter the names of the keyboard and mouse devices into the configuration file.
+
+First step, you need the find and remember the exact names of the devices you want to add as they are given in the list provided by the popup message.  Then, when you click the "Open" button you will be placed into an edit session with the AutoKey configuration file.  You need to enter the keyboard and mouse names in the <code>keyboard: []</code> and <code>mouse: []</code> lists as shown below:
+
+
 
 To fix this I will add the names of the keyboards and mice that AutoKey missed to the appropriate fields in the UInput device list in AutoKey's Edit ⮞ Preferences dialog.
 
