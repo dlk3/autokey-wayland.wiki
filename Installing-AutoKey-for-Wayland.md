@@ -149,3 +149,17 @@ These common issues are discussed in the [FAQ](https://github.com/dlk3/autokey-w
 
 * [AutoKey tells me it can't find my keyboard/mouse](https://github.com/dlk3/autokey-wayland/wiki/FAQ-%E2%80%90-Frequently-Asked-Questions#autokey-doesnt-respond-to-my-my-keyboardmouse)
 * [After I've started AutoKey I can't find it on my desktop](https://github.com/dlk3/autokey-wayland/wiki/FAQ-%E2%80%90-Frequently-Asked-Questions#nothing-happens-when-i-start-autokey)
+
+### Cleaning up after ourselves
+To completely remove a manual installation of Autokey for Wayland:
+```
+    #  If you installed the AutoKey icon files in ~/.local/share/icons, then:
+    find ~/.local/share/icons -iwholename \*/autokey\* -delete
+
+    rm -fr ~/src/autokey-wayland
+    gnome-extensions disable autokey-gnome-extension-autokey@autokey
+    gnome-extensions uninstall autokey-gnome-extension-autokey@autokey
+    sudo rm /etc/udev/rules.d/10-autokey.rules
+    sudo usermod -r -G input $(id -un)
+    mv ~/.config/autokey-backup ~/.config/autokey
+    sudo shutdown -r now
