@@ -14,17 +14,13 @@ AutoKey on Wayland tries to connect to all of the keyboards and mice attached to
 
 ![popup error message screenshot](https://github.com/user-attachments/assets/c474afaa-dca5-458c-a7db-7e30a56824d2)
 
-As the message says, you should enter the names of the keyboard and mouse devices into the configuration file.
+As the message says, you should enter the names of the keyboard and mouse devices into the AutoKey configuration file:
 
-First step, you need the find and remember the exact names of the devices you want to add as they are given in the list provided by the popup message.  Then, when you click the "Open" button you will be placed into an edit session with the AutoKey configuration file.  You need to enter the keyboard and mouse names in the <code>keyboard: []</code> and <code>mouse: []</code> lists as shown below:
+First step, you need the find and remember the exact names of the devices you want to add as they are given in the list provided by the popup message.  Then, when you click the "Open" button you will be placed into an edit session with the AutoKey configuration file.  You need to enter the keyboard and mouse names in the <code>keyboard: []</code> and <code>mouse: []</code> lists as shown in the edit session below:
 
+![edit session](https://github.com/user-attachments/assets/6cbd0f3b-f2da-4606-a8ee-aefa39becc76)
 
-
-To fix this I will add the names of the keyboards and mice that AutoKey missed to the appropriate fields in the UInput device list in AutoKey's Edit ⮞ Preferences dialog.
-
-![keyboard-mouse-dialog](https://github.com/user-attachments/assets/166432d9-7c11-42b3-b687-7d3208e8fe71)
-
-The Logitech K400 is a USB keyboard that I don't always have attached to the system, but I include it here so that AutoKey will recognize it when I do plug it in.  AutoKey can recognize new devices when they are plugged into a running system provided it knows their names, or their names have the words "keyboard" or "mouse" in them, same as before.
+This example demonstrates that the values can be a list of devices enclosed in brackets (<code>[]</code>) or a single device name string.  The Logitech K400 is a USB keyboard that I don't always have attached to the system, but I include it here so that AutoKey will recognize it when I do plug it in.  AutoKey can recognize new devices when they are plugged into a running system provided it knows their names, or their names have the words "keyboard" or "mouse" in them, same as before.
 
 Now, when I restart AutoKey I see this in the log:
 
@@ -32,7 +28,11 @@ Now, when I restart AutoKey I see this in the log:
             Logitech K270
             Logitech MX Ergo
 
-AutoKey has recognized and "grabbed" all my input devices.
+AutoKey has recognized and "grabbed" my keyboard and mouse devices.
+
+Once AutoKey is running, the keyboard and mouse device names can be adjusted in AutoKey's Edit ⮞ Preferences dialog.
+
+![keyboard-mouse-dialog](https://github.com/user-attachments/assets/166432d9-7c11-42b3-b687-7d3208e8fe71)
 
 ## My hotkey definitions changed after I installed AutoKey for Wayland and I didn't do it
 This version of AutoKey works under both X11 and Wayland.  If you switch back and forth between these two environments, the names used for some of the modifier keys used in hotkey combinations can change and this can mess with your hotkey definitions.  This will eventually get fixed but it won't be a trivial effort.  For now the assumption is that most people will stay in either the X11 or Wayland environments and won't switch back and forth, making this a low-priority issue.  If that's an incorrect assumption, let us know with [a bug report](https://github.com/dlk3/autokey-wayland/issues/new/choose).
