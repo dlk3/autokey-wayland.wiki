@@ -148,8 +148,8 @@ You could put these commands into a startup script if you wanted to.
 
 These common issues are discussed in the [FAQ](https://github.com/dlk3/autokey-wayland/wiki/FAQ-%E2%80%90-Frequently-Asked-Questions):
 
-* [AutoKey tells me it can't find my keyboard/mouse](https://github.com/dlk3/autokey-wayland/wiki/FAQ-%E2%80%90-Frequently-Asked-Questions#autokey-doesnt-respond-to-my-my-keyboardmouse)
 * [After I've started AutoKey I can't find it on my desktop](https://github.com/dlk3/autokey-wayland/wiki/FAQ-%E2%80%90-Frequently-Asked-Questions#nothing-happens-when-i-start-autokey)
+* [AutoKey tells me it can't find my keyboard/mouse](https://github.com/dlk3/autokey-wayland/wiki/FAQ-%E2%80%90-Frequently-Asked-Questions#autokey-tells-me-it-cant-find-my-keyboardmouse)
 
 ### Cleaning up after ourselves
 To completely remove a manual installation of Autokey for Wayland:
