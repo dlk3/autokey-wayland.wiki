@@ -136,7 +136,7 @@ After you terminate AutoKey, the virtual environment can be deactivated by enter
 ```
 Your command prompt will return to normal to signal that you've left the virtual environment.
 ### 8) Running AutoKey again
-On subsequent runs, start AutoKey with these commands:
+Run AutoKey with these commands:
 ```
     source ~/src/autokey-wayland/.venv/bin/activate
     cd ~/src/autokey-wayland/lib
