@@ -32,6 +32,13 @@ Install AutoKey:
 ```
 If you have the "official" version of AutoKey installed this will upgrade/replace it.
 
+## Troubleshooting AutoKey startup problems
+
+These common issues are discussed in the [FAQ](https://github.com/dlk3/autokey-wayland/wiki/FAQ-%E2%80%90-Frequently-Asked-Questions):
+
+* [After I've started AutoKey I can't find it on my desktop](https://github.com/dlk3/autokey-wayland/wiki/FAQ-%E2%80%90-Frequently-Asked-Questions#nothing-happens-when-i-start-autokey)
+* [AutoKey tells me it can't find my keyboard/mouse](https://github.com/dlk3/autokey-wayland/wiki/FAQ-%E2%80%90-Frequently-Asked-Questions#autokey-tells-me-it-cant-find-my-keyboardmouse)
+
 ## Installing manually from GitHub
 
 It is possible to install the AutoKey for Wayland code locally and run that code in a Python virtual environment.  This is useful if you are a developer who wants to work with the code, or if you're on a system for which there is no installation package available.
@@ -144,13 +151,6 @@ Run AutoKey with these commands:
     deactivate
 ```
 You could put these commands into a startup script if you wanted to.
-### Troubleshooting AutoKey startup problems
-
-These common issues are discussed in the [FAQ](https://github.com/dlk3/autokey-wayland/wiki/FAQ-%E2%80%90-Frequently-Asked-Questions):
-
-* [After I've started AutoKey I can't find it on my desktop](https://github.com/dlk3/autokey-wayland/wiki/FAQ-%E2%80%90-Frequently-Asked-Questions#nothing-happens-when-i-start-autokey)
-* [AutoKey tells me it can't find my keyboard/mouse](https://github.com/dlk3/autokey-wayland/wiki/FAQ-%E2%80%90-Frequently-Asked-Questions#autokey-tells-me-it-cant-find-my-keyboardmouse)
-
 ### Cleaning up after ourselves
 To completely remove a manual installation of Autokey for Wayland:
 ```
