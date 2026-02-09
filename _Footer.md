@@ -1,0 +1,1 @@
+&copy; 2026 David King <dave@daveking.com>
