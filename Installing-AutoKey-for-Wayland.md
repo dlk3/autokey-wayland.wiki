@@ -150,7 +150,21 @@ Run AutoKey with these commands:
     python3 -m autokey.gtkui -v
     deactivate
 ```
-You could put these commands into a startup script if you wanted to.
+You could put these commands into a startup script if you wanted to.  Here's mine:
+```
+    #  Run AutoKey from source
+
+    #  Check to see if AutoKey is already running
+    if ps -ef | grep -iq "[p]ython.*autokey"; then
+      echo "AutoKey is already running"
+      exit 1
+    fi
+
+    source ~/src/autokey-wayland/.venv/bin/activate
+    cd ~/src/autokey-wayland/lib
+    python -m autokey.gtkui $@
+    deactivate
+```
 ### Cleaning up after ourselves
 To completely remove a manual installation of Autokey for Wayland:
 ```
