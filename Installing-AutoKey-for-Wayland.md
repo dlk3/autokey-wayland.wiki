@@ -1,192 +1,151 @@
-Wayland support is limited to GNOME-based desktops.  It relies on a custom GNOME Shell extension to provide the information it needs about desktop windows.
+AutoKey for Wayland only supports Gnome desktops at the moment.  AutoKey relies on a custom Gnome Shell extension to interact with desktop windows.  There is no similar support (yet) for KDE or other desktop environments.
 
-This version of AutoKey still supports X11 desktops.  You should be able to switch between Wayland and X11 desktop environments without any problems.  AutoKey looks at the XDG_SESSION_TYPE environment variable to determine whether or not it is running in Wayland.
+AutoKey for Wayland does still support X11 desktops.  If your system has both X11 and Wayland available is possible to switch back and forth between Wayland and X11 desktop environments without problems.  AutoKey looks at the XDG_SESSION_TYPE environment variable to determine what environment it's currently running in.
 
-Basic testing of this version of AutoKey has been done on:
-- Ubuntu 24.04 (GNOME Shell 46.0) - Wayland and X11
-- Fedora 41 Workstation (GNOME Shell 47.2) - Wayland only, X11 is deprecated in this release
-- Fedora 42 Workstation (GNOME Shell 48.7) - Wayland only
-- Fedora 43 Workstation (GNOME Shell 49.3) - Wayland only
+Basic testing of this version of AutoKey has been done on Ubuntu 24.04 LTS and Fedora 41/42/43.
 
 ## Fedora Packages
 
-AutoKey packages are available in a COPR repository for currently supported versions of Fedora. 
+AutoKey packages are available in a [COPR](https://copr.fedorainfracloud.org/coprs/) repository for currently supported versions of Fedora. 
 
 Enable my COPR repository on your system:
-
-        sudo dnf copr enable dlk/autokey
-
+```
+    sudo dnf copr enable dlk/autokey
+```
 Install AutoKey:
-
-        sudo dnf install autokey-gtk
-
+```
+    sudo dnf install autokey-gtk
+```
 If you have the "official" version of AutoKey installed this will upgrade/replace it.
 
 ## Ubuntu/Debian Packages
 
-Enable my PPA on your system:
-
-     curl -s --compressed "https://daveking.com/autokey-wayland-ppa/autokey-wayland-ppa.gpg" | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/autokey-wayland-ppa.gpg >/dev/null
-     sudo curl -s --compressed -o /etc/apt/sources.list.d/autokey-wayland-ppa.list "https://daveking.com/autokey-wayland-ppa/autokey-wayland-ppa.list"
-
+Enable my PPA (Personal Package Archive) on your system:
+```
+    curl -s --compressed "https://daveking.com/autokey-wayland-ppa/autokey-wayland-ppa.gpg" | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/autokey-wayland-ppa.gpg >/dev/null
+    sudo curl -s --compressed -o /etc/apt/sources.list.d/autokey-wayland-ppa.list "https://daveking.com/autokey-wayland-ppa/autokey-wayland-ppa.list"
+```
 Install AutoKey:
-
-     sudo apt update
-     sudo apt install autokey-gtk
-
+```
+    sudo apt update
+    sudo apt install autokey-gtk
+```
 If you have the "official" version of AutoKey installed this will upgrade/replace it.
 
 ## Installing manually from GitHub
 
-### 1) Clone the AutoKey for Wayland repository
+It is possible to install the AutoKey for Wayland code locally and run that code in a Python virtual environment.  This is useful if you are a developer who wants to work with the code, or if you're on a system for which there is no installation package available.
+
+If you already have a "production" instance of AutoKey installed on your system using a distribution package, you do not need to remove it.  The instance you are about to install manually will not interfere with your "production" installation, as long as you don't try to run them both at the same time.  To be safe, you should backup the contents of your current AutoKey configuration directory before you start.  A command like this would do the trick:
+```
+    cp -r ~/.config/autokey ~/.config/autokey-backup
+```
+If things go horribly wrong you can always move the backup back into place and return to using your "production" instance.
+### 1) Clone the AutoKey for Wayland repository locally
+The following commands will download the AutoKey for Wayland code into the ${HOME}/src/autokey-wayland directory on your system:
 ```
     mkdir -p ~/src
     cd ~/src
     git clone https://github.com/dlk3/autokey-wayland
 ```
-### 2a) Install Ubuntu system prereqs:
+If your systems says that it does not have the <code>git</code> command then do:
+
+* On Ubuntu:
+```
+        sudo apt install git
+```
+* On Fedora:
+```
+        sudo dnf install git
+```
+### 2) Install system prerequisites
+#### 2a) Installing Ubuntu system prereqs:
 ```
     sudo apt update
     sudo apt install make build-essential libcairo2-dev python3-venv gnome-shell-extension-manager -y
     cd ~/src/autokey
     xargs -a apt-requirements.txt sudo apt install -y
 ```
-### 2b) Install Fedora system prereqs:
+#### 2b) Installing Fedora system prereqs:
 ```
     sudo dnf -y group install c-development
-    sudo dnf -y install git make cmake dbus-glib-devel python3-devel cairo-devel gobject-introspection-devel cairo-gobject-devel
-    cd ~/src/autokey
+    sudo dnf -y install make cmake dbus-glib-devel python3-devel cairo-devel gobject-introspection-devel cairo-gobject-devel
+    cd ~/src/autokey-wayland
     xargs -a rpm-requirements.txt sudo dnf -y install
 ```
-### 3) Install AutoKey
-**NOTE** If you only ever run under X11 and don't need Wayland support you can skip the next four steps and jump down to the "3.5 Install AutoKey in a Python virtual environment" step.
-####  3.1) Install the autokey-gnome-extension GNOME Shell extension
+### 3) Configure your system to run AutoKey
+**NOTE** If you are installing AutoKey just for X11 and you don't need Wayland support, you can skip all of step 3 and jump down to step 4, "Installing the AutoKey icons".
+#### 3.1) Install the autokey-gnome-extension@autokey Gnome Shell extension
+Enter these three commands to build and install AutoKey's Gnome Shell extension:
 ```
-    cd ~/src/autokey/autokey-gnome-extension
+    cd ~/src/autokey-wayland/autokey-gnome-extension
     make
-    gnome-extensions install autokey-gnome-extension@autokey.zip
+    gnome-extensions install autokey-gnome-extension@autokey.gnome-shell.zip
 ```
-####  3.2) Make system configuration changes to enable use of the uinput interface
+#### 3.2) Make system configuration changes to enable the use of the uinput interface
+Copy in a new udev rules file that gives members of the "input" user group write access to the /dev/uinput kernel device:
 ```
-    #  Add a new udev rule configuration file that grants the "input" user group access to the /dev/uinput kernel device (copy these three lines together as one into a terminal window and press enter)
-    sudo tee /etc/udev/rules.d/10-autokey.rules > /dev/null <<EOF
-    KERNEL=="uinput", SUBSYSTEM=="misc", OPTIONS+="static_node=uinput", TAG+="uaccess", GROUP="input", MODE="0660"
-    EOF
+    sudo cp ~/src/autokey-wayland/config/10-autokey.rules /etc/udev/rules.d/
 ```
-#### 3.3) Reboot
-The GNOME Shell extension and the UDEV changes we have made require a system reboot to come into effect.
+#### 3.3) Add your userid to the "input" user group
+Enter this command:
+```
+    sudo usermod -a -G input $(id -un)
+```
+#### 3.4) Reboot
+In order for the previous three changes to come into effect you must reboot:
 ```
     sudo shutdown -r now
 ```
-#### 3.4) Enable the GNOME Shell extension and add your userid to the "input" user group
-Run this script:
+#### 3.5) Enable the Gnome Shell extension for your userid
+After you've logged back in, enter this command:
 ```
-    ~/src/autokey/autokey-user-config
+    gnome-extensions enable autokey-gnome-extension@autokey 
 ```
-You will be prompted to log off and log back on again after running that script.
-####  3.5) Install AutoKey in a Python virtual environment
-Using a virtual environment is highly recommended to ensure that the modules installed to support AutoKey do not conflict with your default Python environment.
+### 4) Install the AutoKey icons
+If you have a "production" instance of AutoKey, these icons may already be installed.  If you don't already have them, these commands will put them in place:
 ```
-    #  Create the virtual environment in the ~/venv directory and activate it
-    python3 -m venv ~/venv
-    source ~/venv/bin/activate
-
-    #  Install prerequisite Python modules into the virtual environment
+    mkdir ~/.local/share/icons   #  You may already have this directory
+    cd ~/src/autokey-wayland/config
+    cp -vr *.png *.svg Humanity ubuntu-mono-* ~/.local/share/icons/
+```
+### 5) Install AutoKey in a Python virtual environment
+Using a virtual environment is highly recommended as doing so ensures that the modules installed to support AutoKey do not interfere with your system's regular Python environment.
+#### 5.1) Create the virtual environment
+```
+    cd ~/src/autokey-wayland
+    python3 -m venv .venv
+    source .venv/bin/activate
+```
+The virtual environment has been created in the ~/src/autokey-wayland/.venv directory and it has been activated.  Notice that your command prompt has been changed to indicate that you are now in the virtual environment.
+#### 5.2) Install prerequisite Python modules for AutoKey into the virtual environment
+```
     pip install packaging pyasyncore evdev
-    cd ~/src/autokey
     pip install -r pip-requirements.txt
 ```
-#### 3.6) Run AutoKey
+### 6) Run AutoKey from the virtual environment
 ```
-    #  Backup your existing autokey configuration files, this new version of autokey will modify them:
-    cp -R ~/.config/autokey ~/.config/autokey-backup
-
-    #  Run autokey
-    cd ~/src/autokey/lib
-    python3 -m autokey.gtkui -vc
-```
-After AutoKey has been terminated, the Python virtual environment can be deactivated by entering the command ```deactivate``` at the command prompt, or by exiting the terminal window.
-
-On subsequent runs, start AutoKey with these commands:
-```
-    source ~/venv/bin/activate
-    cd ~/src/autokey/lib
+    cd ~/src/autokey-wayland/lib
     python3 -m autokey.gtkui -v
 ```
-**Important** When AutoKey starts, it does not open a window unless this is your very first time running AutoKey, i.e., the ```~/.config/autokey``` directory does not exist.  Instead, it places an "A" icon in the system tray through which its main window and other functions can be accessed.
+### 7) Exiting the virtual environment when you are finished with AutoKey
 
-If you are a GNOME desktop user, your desktop may not have a system tray and therefore it will appear that nothing happened when you started AutoKey.  To use AutoKey effectively you should install a GNOME Shell extension that adds a system tray to your desktop.  My personal favorite extension for this purpose is "AppIndicator and KStatusNotifierItem Support by 3v1n0" but there are other choices.  Ubuntu, for example, comes with the "Ubuntu Appindicators" extension already installed so this isn't a problem there.  Go to [https://extensions.gnome.org](https://extensions.gnome.org) to find, install, and manage GNOME Shell extensions on your desktop.
-
-If you don't already have the AutoKey icons installed on your system from some prior version of AutoKey, AutoKey will show up in the system tray not as an "A" icon but as an unknown three dot icon.
-Step 4 will fix that.
-
-### 4) Installing the AutoKey icons
-If you don't already have the AutoKey icons installed on your system from some prior version of AutoKey then install them:
+After you terminate AutoKey, the virtual environment can be deactivated by entering:
 ```
-mkdir ~/.local/share/icons   #  If you don't already have this directory
-cd ~/src/autokey/config/
-cp -vr *.png *.svg Humanity ubuntu-mono-* ~/.local/share/icons/
+    deactivate
 ```
-### 5) AutoKey doesn't see my keyboard/mouse when I'm on Wayland
-
-AutoKey on Wayland tries to connect to all of the keyboards and mice attached to the system.  However, it only recognizes devices that have the word "keyboard" or "mouse" in their names so it may not have recognized your device(s).  You will get an error message from AutoKey if it can't recognize at least one keyboard and one mouse.
-
-To help AutoKey recognize all of the keyboards and mice that you use, you should add the names of the ones that AutoKey missed manually in the AutoKey configuration.
-
-First step, you need the names of the devices you want to add.  When AutoKey is run with the "-v" option it outputs a list of all the devices it sees on the system, and the ones that it "grabbed" because it recognized them as keyboards or mice.  On my system that list looks like this:
+Your command prompt will return to normal to signal that you've left the virtual environment.
+### 8) Running AutoKey again
+On subsequent runs, start AutoKey with these commands:
 ```
-2025-01-01 17:13:02,386 DEBUG - autokey.uinput_interface - The following devices are available on this system:
-        Sleep Button
-        Power Button
-        Power Button
-        Logitech K270
-        Logitech MX Ergo
-        PC Speaker
-        Eee PC WMI hotkeys
-        HDA NVidia HDMI/DP,pcm=3
-        HDA NVidia HDMI/DP,pcm=7
-        HDA NVidia HDMI/DP,pcm=8
-        HDA NVidia HDMI/DP,pcm=9
-        HDA Intel PCH Rear Mic
-        HDA Intel PCH Front Mic
-        HDA Intel PCH Line
-        HDA Intel PCH Line Out Front
-        HDA Intel PCH Line Out Surround
-        HDA Intel PCH Line Out CLFE
-        HDA Intel PCH Front Headphone
-2025-01-01 17:13:02,386 DEBUG - autokey.uinput_interface - I grabbed these devices from that list: 
+    source ~/src/autokey-wayland/.venv/bin/activate
+    cd ~/src/autokey-wayland/lib
+    python3 -m autokey.gtkui -v
 ```
-In my case, none of my devices have the words "keyboard" or "mouse" in their names so AutoKey wasn't able to recognize and didn't grab anything.  I got an error message saying that AutoKey couldn't find a keyboard device on my system.
+You could put these commands into a startup script if you wanted to.
+### Troubleshooting AutoKey startup problems
 
-To fix this I will add the names of the keyboards and mice that AutoKey missed to the appropriate fields in the UInput device list in AutoKey's Edit ⮞ Preferences dialog.
+These common issues are discussed in the [FAQ](https://github.com/dlk3/autokey-wayland/wiki/FAQ-%E2%80%90-Frequently-Asked-Questions):
 
-![keyboard-mouse-dialog](https://github.com/user-attachments/assets/166432d9-7c11-42b3-b687-7d3208e8fe71)
-
-The Logitech K400 is a USB keyboard that I don't always have attached to the system, but I include it here so that AutoKey will recognize it when I do plug it in.  AutoKey can recognize new devices when they are plugged into a running system provided it knows their names, or their names have the words "keyboard" or "mouse" in them, same as before.
-
-Now, when I restart AutoKey I see this in the log:
-
-    2025-01-01 17:15:27,125 DEBUG - autokey.uinput_interface - I grabbed these devices from that list: 
-            Logitech K270
-            Logitech MX Ergo
-
-AutoKey has recognized and "grabbed" all my input devices.
-
-### 6) Some of my hotkey definitions changed after I installed AutoKey for Wayland and I didn't do it
-This version of AutoKey works under both X11 and Wayland.  If you switch back and forth between these two environments, the names used for some of the modifier keys used in hotkey combinations can change and this can mess with your hotkey definitions.  This will eventually get fixed but it won't be a trivial effort.  For now the assumption is that most people will stay in either the X11 or Wayland environments and won't switch back and forth, making this a low-priority issue.  If that's an incorrect assumption, let us know with [a bug report](https://github.com/autokey/autokey/issues/new/choose).
-
-### 7) Cleaning up after ourselves
-To completely remove a manual installation of Autokey for Wayland:
-```
-    #  If you installed the AutoKey icon files in ~/.local/share/icons, then:
-    find ~/.local/share/icons -iwholename \*/autokey\* -delete
-
-    rm -fr ~/src/autokey
-    rm -fr ~/venv
-    gnome-extensions disable autokey-gnome-extension-autokey@autokey
-    gnome-extensions uninstall autokey-gnome-extension-autokey@autokey
-    sudo rm /etc/udev/rules.d/10-autokey.rules
-    sudo usermod -r -G input $USER
-    mv ~/.config/autokey-backup ~/.config/autokey
-    sudo shutdown -r now
-```
+* [AutoKey tells me it can't find my keyboard/mouse](https://github.com/dlk3/autokey-wayland/wiki/FAQ-%E2%80%90-Frequently-Asked-Questions#autokey-doesnt-respond-to-my-my-keyboardmouse)
+* [After I've started AutoKey I can't find it on my desktop](https://github.com/dlk3/autokey-wayland/wiki/FAQ-%E2%80%90-Frequently-Asked-Questions#nothing-happens-when-i-start-autokey)
