@@ -141,6 +141,7 @@ On subsequent runs, start AutoKey with these commands:
     source ~/src/autokey-wayland/.venv/bin/activate
     cd ~/src/autokey-wayland/lib
     python3 -m autokey.gtkui -v
+    deactivate
 ```
 You could put these commands into a startup script if you wanted to.
 ### Troubleshooting AutoKey startup problems
