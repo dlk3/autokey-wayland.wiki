@@ -11,7 +11,7 @@ Wayland is designed to close the X11 security holes that allowed one application
 
 ## What Behaves Differently Under Wayland
 
-*  Using <ctrl+v>, the clipboard, and the clipboard API in scripts:<br /><br />Wayland security prevents any application that does not have focus on the desktop from accessing the clipboard.  For hot keys and abbreviations, AutoKey functions as a background application.  Wayland will not allow it to push content onto the clipboard, so sending text and images via the clipboard won't work there.  If you put those same functions into AutoKey's notification menu however, they will work just fine.  When the notification menu is poped open, AutoKey now has a window that has focus on the desktop and Wayland will allow it to interact with the clipboard.
+*  Using <ctrl+v>, the clipboard, and the clipboard API in scripts:<br /><br />Wayland security prevents any application that does not have focus on the desktop from accessing the clipboard.  For hot keys and abbreviations, AutoKey functions as a background application.  Wayland will not allow it to push content onto the clipboard, so sending text and images via the clipboard won't work there.  If you put those same functions into AutoKey's notification menu, however, they will work just fine.  When the notification menu is open, AutoKey now has a window that has focus on the desktop, and Wayland will allow it to interact with the clipboard.
 
 
 ## What Does Not Work Under Wayland
