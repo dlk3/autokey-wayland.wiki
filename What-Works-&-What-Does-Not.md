@@ -9,7 +9,11 @@ Wayland is designed to close the X11 security holes that allowed one application
   * Some of the "mouse" move/click API calls work, some don't.  More work is needed to figure out what's usable and/or fixable and what isn't.
   * Some of the "window" API calls work, some don't.  More work is needed to figure out what's usable and/or fixable and what isn't.
 
+## What Behaves Differently Under Wayland
+
+*  Using <ctrl+v>, the clipboard, and the clipboard API in scripts:<br /><br />Wayland security prevents any application that does not have focus on the desktop from accessing the clipboard.  For hot keys and abbreviations, AutoKey functions as a background application.  Wayland will not allow it to push content onto the clipboard, so sending text and images via the clipboard won't work there.  If you put those same functions into AutoKey's notification menu however, they will work just fine.  When the notification menu is poped open, AutoKey now has a window that has focus on the desktop and Wayland will allow it to interact with the clipboard.
+
+
 ## What Does Not Work Under Wayland
 
-* Anything involving cut and paste or the clipboard - Wayland security prevents background applications from accessing the clipboard
 * The "highlevel" API calls.  (They depend on xautomation which is X11-only and doesn't work in Wayland.)
