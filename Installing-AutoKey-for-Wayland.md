@@ -91,7 +91,7 @@ Enter these three commands to build and install AutoKey's Gnome Shell extension:
 ```
     cd ~/src/autokey-wayland/autokey-gnome-extension
     make
-    gnome-extensions install autokey-gnome-extension@autokey.gnome-shell.zip
+    gnome-extensions install autokey-gnome-extension@autokey.zip
 ```
 #### 3.2) Make system configuration changes to enable the use of the uinput interface
 Copy in a new udev rules file that gives members of the "input" user group write access to the /dev/uinput kernel device:
