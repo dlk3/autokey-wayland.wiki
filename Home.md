@@ -2,7 +2,7 @@
 
 This fork of the [AutoKey](https://github.com/autokey/autokey) project enables the unreleased code that the "develop" branch of the official [AutoKey](https://github.com/autokey/autokey) project contains to support the Gnome/Wayland desktop.  This fork contains fixes, plus additional changes and enhancements, to make AutoKey function properly in both the X11 and Gnome/Wayland environments.  
 
-**Important:** This version of AutoKey currently only works with Gnome desktops under Wayland.  Under X11, it continues to work with any desktop environment.  I hope to extend Wayland support to include KDE shortly and to other desktop environments in the future.
+**Important:** This version of AutoKey currently only works with Gnome desktops under Wayland.  Under X11, it continues to work with any desktop environment.  I hope to extend Wayland support to KDE shortly, and to other desktop environments in the future.
 
 [What Works & What Does Not](https://github.com/dlk3/autokey-wayland/wiki/What-Works-&-What-Does-Not)
 
