@@ -72,7 +72,7 @@ If your system says that it does not have the <code>git</code> command then do:
 ```
     sudo apt update
     sudo apt install make build-essential libcairo2-dev python3-venv gnome-shell-extension-manager -y
-    cd ~/src/autokey
+    cd ~/src/autokey-wayland
     xargs -a apt-requirements.txt sudo apt install -y
 ```
 #### 2b) Installing Fedora system prereqs:
