@@ -125,7 +125,7 @@ Using a virtual environment is highly recommended as doing so ensures that the m
 #### 5.1) Create the virtual environment
 ```
     cd ~/src/autokey-wayland
-    python3 -m venv .venv
+    python3 -m venv --system-site-packages .venv
     source .venv/bin/activate
 ```
 The virtual environment has been created in the ~/src/autokey-wayland/.venv directory and it has been activated.  Notice that your command prompt has been changed to indicate that you are now in the virtual environment.
