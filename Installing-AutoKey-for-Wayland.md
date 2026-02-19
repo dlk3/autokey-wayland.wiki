@@ -2,7 +2,7 @@ AutoKey for Wayland only supports Gnome desktops at the moment.  AutoKey relies 
 
 AutoKey for Wayland does still support X11 desktops.  If your system has both X11 and Wayland available it is possible to switch back and forth between Wayland and X11 desktop environments without problems.  AutoKey looks at the XDG_SESSION_TYPE environment variable to determine what environment it's currently running in.
 
-Basic testing of this version of AutoKey has been done on Ubuntu 24.04 LTS and Fedora 41/42/43.
+Basic testing of this version of AutoKey has been done on Debian 13.3, Kubuntu 24.10, Ubuntu 24.04 LTS and Fedora 41/42/43.
 
 ## Fedora Packages
 
