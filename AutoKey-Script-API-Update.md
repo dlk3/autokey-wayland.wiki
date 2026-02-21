@@ -1,1 +1,1 @@
-Here is the latest [AutoKey Script API documention](https://html-preview.github.io/?url=https://raw.githubusercontent.com/dlk3/autokey-wayland/main/doc/scripting/index.html), generated from the code modules in the repository.
+Here is the latest [AutoKey Script API documentation](https://html-preview.github.io/?url=https://raw.githubusercontent.com/dlk3/autokey-wayland/main/doc/scripting/index.html), generated from the code modules in this repository.  This includes the changes made to support the Wayland environment.
