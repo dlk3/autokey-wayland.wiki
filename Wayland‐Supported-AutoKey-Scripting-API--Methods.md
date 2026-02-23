@@ -1,102 +1,87 @@
+The following tables list all of the AutoKey script API methods.  The methods supported in the X11 and Wayland environments are indicated with green checks.
+
 | Keyboard API | X11 | Wayland|
 | -- | -- | -- |
-| Keyboard.fake_keypress() | ✔️ | ✔️ |
-| Keyboard.press_key() | ✔️ | ✔️ |
-| Keyboard.release_key() | ✔️ | ✔️ |
-| Keyboard.send_key() | ✔️ | ✔️ |
-| Keyboard.send_keys() | ✔️ | ✔️ |
-| Keyboard.wait_for_keyevent() | ✔️ | ✔️ |
-| Keyboard.wait_for_keypress() | ✔️ | ✔️ |
+| keyboard.fake_keypress() | ✔️ | ✔️ |
+| keyboard.press_key() | ✔️ | ✔️ |
+| keyboard.release_key() | ✔️ | ✔️ |
+| keyboard.send_key() | ✔️ | ✔️ |
+| keyboard.send_keys() | ✔️ | ✔️ |
+| keyboard.wait_for_keyevent() | ✔️ | ✔️ |
+| keyboard.wait_for_keypress() | ✔️ | ✔️ |
 
 | Mouse API | X11 | Wayland |
 | -- | -- | -- |
-| Mouse.click_absolute() | ✔️ | ✔️ |
-| Mouse.click_relative() | ✔️ | ✔️ |
-| Mouse.click_relative_self() | ✔️ | ✔️ |
-| Mouse.get_location() | ✔️ | ✔️ |
-| Mouse.get_relative_location() | ✔️ | ✔️ |
-| Mouse.move_cursor() | ✔️ | ✔️ |
-| Mouse.move_relative() | ✔️ | ✔️ |
-| Mouse.move_relative_self() | ✔️ | ✔️ |
-| Mouse.press_button() | ✔️ | ✔️ |
-| Mouse.release_button() | ✔️ | ✔️ |
-| Mouse.scroll_down() | ✔️ | ✔️ |
-| Mouse.scroll_up() | ✔️ | ✔️ |
-| Mouse.select_area() | ✔️ | ✔️ |
-| Mouse.wait_for_click() | ✔️ | ✔️ |
+| mouse.click_absolute() | ✔️ | ✔️ |
+| mouse.click_relative() | ✔️ | ✔️ |
+| mouse.click_relative_self() | ✔️ | ✔️ |
+| mouse.get_location() | ✔️ | ✔️ |
+| mouse.get_relative_location() | ✔️ | ✔️ |
+| mouse.move_cursor() | ✔️ | ✔️ |
+| mouse.move_relative() | ✔️ | ✔️ |
+| mouse.move_relative_self() | ✔️ | ✔️ |
+| mouse.press_button() | ✔️ | ✔️ |
+| mouse.release_button() | ✔️ | ✔️ |
+| mouse.scroll_down() | ✔️ | ✔️ |
+| mouse.scroll_up() | ✔️ | ✔️ |
+| mouse.select_area() | ✔️ | ✔️ |
+| mouse.wait_for_click() | ✔️ | ✔️ |
 
 | Store API | X11 | Wayland |
 | -- | -- | -- |
-| Store.get_global_value() | ✔️ | ✔️ |
-| Store.get_value() | ✔️ | ✔️ |
-| Store.has_key() | ✔️ | ✔️ |
-| Store.remove_global_value() | ✔️ | ✔️ |
-| Store.remove_value() | ✔️ | ✔️ |
-| Store.set_global_value() | ✔️ | ✔️ |
-| Store.set_value() | ✔️ | ✔️ |
+| store.get_global_value() | ✔️ | ✔️ |
+| store.get_value() | ✔️ | ✔️ |
+| store.has_key() | ✔️ | ✔️ |
+| store.remove_global_value() | ✔️ | ✔️ |
+| store.remove_value() | ✔️ | ✔️ |
+| store.set_global_value() | ✔️ | ✔️ |
+| store.set_value() | ✔️ | ✔️ |
 
-| QtDialog API | X11 | Wayland |
+| Dialog API | X11 | Wayland |
 | -- | -- | -- |
-| QtDialog.calendar() | ✔️ | ✔️ |
-| QtDialog.choose_colour() | ✔️ | ✔️ |
-| QtDialog.choose_directory() | ✔️ | ✔️ |
-| QtDialog.combo_menu() | ✔️ | ✔️ |
-| QtDialog.info_dialog() | ✔️ | ✔️ |
-| QtDialog.input_dialog() | ✔️ | ✔️ |
-| QtDialog.list_menu() | ✔️ | ✔️ |
-| QtDialog.list_menu_multi() | ✔️ | ✔️ |
-| QtDialog.open_file() | ✔️ | ✔️ |
-| QtDialog.password_dialog() | ✔️ | ✔️ |
-| QtDialog.save_file() | ✔️ | ✔️ |
+| dialog.calendar() | ✔️ | ✔️ |
+| dialog.choose_colour() | ✔️ | ✔️ |
+| dialog.choose_directory() | ✔️ | ✔️ |
+| dialog.combo_menu() | ✔️ | ✔️ |
+| dialog.info_dialog() | ✔️ | ✔️ |
+| dialog.input_dialog() | ✔️ | ✔️ |
+| dialog.list_menu() | ✔️ | ✔️ |
+| dialog.list_menu_multi() | ✔️ | ✔️ |
+| dialog.open_file() | ✔️ | ✔️ |
+| dialog.password_dialog() | ✔️ | ✔️ |
+| dialog.save_file() | ✔️ | ✔️ |
 
-| GtkDialog API | X11 | Wayland |
+| Clipboard API | X11 | Wayland |
 | -- | -- | -- |
-| GtkDialog.calendar() | ✔️ | ✔️ |
-| GtkDialog.choose_colour() | ✔️ | ✔️ |
-| GtkDialog.choose_directory() | ✔️ | ✔️ |
-| GtkDialog.info_dialog() | ✔️ | ✔️ |
-| GtkDialog.input_dialog() | ✔️ | ✔️ |
-| GtkDialog.list_menu() | ✔️ | ✔️ |
-| GtkDialog.list_menu_multi() | ✔️ | ✔️ |
-| GtkDialog.open_file() | ✔️ | ✔️ |
-| GtkDialog.password_dialog() | ✔️ | ✔️ |
-| GtkDialog.save_file() | ✔️ | ✔️ |
+| clipboard.fill_clipboard() | ✔️ | ✔️¹ |
+| clipboard.fill_selection() | ✔️ | ✔️¹ |
+| clipboard.get_clipboard() | ✔️ | ✔️¹ |
+| clipboard.get_selection() | ✔️ | ✔️¹ |
+| clipboard.set_clipboard_image() | ✔️ | ✔️¹ |
 
-| QtClipboard API | X11 | Wayland |
-| -- | -- | -- |
-| QtClipboard.fill_clipboard() | ✔️ | ✔️ |
-| QtClipboard.fill_selection() | ✔️ | ✔️ |
-| QtClipboard.get_clipboard() | ✔️ | ✔️ |
-| QtClipboard.get_selection() | ✔️ | ✔️ |
-| QtClipboard.set_clipboard_image() | ✔️ | ✔️ |
-
-| GtkClipboard API | X11 | Wayland |
-| -- | -- | -- |
-| GtkClipboard.fill_clipboard() | ✔️ | ✔️ |
-| GtkClipboard.fill_selection() | ✔️ | ✔️ |
-| GtkClipboard.get_clipboard() | ✔️ | ✔️ |
-| GtkClipboard.get_selection() | ✔️ | ✔️ |
-| GtkClipboard.selection | ✔️ | ✔️ |
-| GtkClipboard.set_clipboard_image() | ✔️ | ✔️ |
+¹ These methods only work in a script that is run from AutoKey's notification menu.  Wayland only allows applications that have a window open on the desktop with focus to interact with the clipboard.  Backgrounded application are not allowed access.
 
 | System API | X11 | Wayland |
 | -- | -- | -- |
-| System.create_file() | ✔️ | ✔️ |
-| System.exec_command() | ✔️ | ✔️ |
+| system.create_file() | ✔️ | ✔️ |
+| system.exec_command() | ✔️ | ✔️ |
 
 | Window API | X11 | Wayland |
 | -- | -- | -- |
-| Window.activate() | ✔️ | ✔️ |
-| Window.close() | ✔️ | ✔️ |
-| Window.get_active_class() | ✔️ | ✔️ |
-| Window.get_active_geometry() | ✔️ | ✔️ |
-| Window.get_active_title() | ✔️ | ✔️ |
-| Window.move_to_desktop() | ✔️ | ✔️ |
-| Window.resize_move() | ✔️ | ✔️ |
-| Window.set_property() | ✔️ | ✔️ |
-| Window.switch_desktop() | ✔️ | ✔️ |
-| Window.wait_for_exist() | ✔️ | ✔️ |
-| Window.wait_for_focus() | ✔️ | ✔️ |
+| window.activate() | ✔️ | ✔️2 |
+| window.center_window() | ✔️ |  |
+| window.close() | ✔️ | ✔️ |
+| window.get_active_class() | ✔️ | ✔️ |
+| window.get_active_geometry() | ✔️ |  |
+| window.get_active_title() | ✔️ | ✔️ |
+| window.move_to_desktop() | ✔️ |  |
+| window.resize_move() | ✔️ |  |
+| window.set_property() | ✔️ |  |
+| window.switch_desktop() | ✔️ |  |
+| window.wait_for_exist() | ✔️ |  |
+| window.wait_for_focus() | ✔️ | ✔️ |
+
+2 the ```switchDesktop``` and ```by_hex``` options are not supported
 
 | Engine API | X11 | Wayland |
 | -- | -- | -- |
