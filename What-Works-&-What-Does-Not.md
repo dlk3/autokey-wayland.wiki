@@ -22,9 +22,9 @@ Wayland is designed to close the X11 security holes that allowed one application
 
 Updated: February 22, 2025
 
-| Desktop / WM | Wayland Support |
+| Desktop / WM | Wayland Support | AutoKey Support |
 | -- | -- |
-| GNOME Shell | ✔️ Default |
+| GNOME Shell | ✔️ Default | ✔️ |
 | KDE Plasma | ✔️ Stable |
 | XFCE | 🚧 Experimental |
 | Cinnamon | 🚧 Experimental |
