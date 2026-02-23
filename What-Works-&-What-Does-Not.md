@@ -15,6 +15,8 @@ Wayland is designed to close the X11 security holes that allowed one application
 
 ## What Does Not Work Under Wayland
 
+* ?
+
 ## Which Desktops Support Wayland
 
 Updated: February 22, 2025
