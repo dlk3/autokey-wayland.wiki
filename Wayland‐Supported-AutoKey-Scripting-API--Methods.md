@@ -1,4 +1,4 @@
-The following tables list all of the AutoKey script API methods.  The methods supported in the X11 and Wayland environments are indicated with green checks.
+The following tables list the AutoKey script API methods and indicate whether or not they are supported in the X11 and Wayland environments.
 
 | Keyboard API | X11 | Wayland|
 | -- | -- | -- |
@@ -68,58 +68,53 @@ The following tables list all of the AutoKey script API methods.  The methods su
 
 | Window API | X11 | Wayland |
 | -- | -- | -- |
-| window.activate() | ✔️ | ✔️2 |
+| window.activate() | ✔️ | ✔️² |
 | window.center_window() | ✔️ |  |
 | window.close() | ✔️ | ✔️ |
 | window.get_active_class() | ✔️ | ✔️ |
 | window.get_active_geometry() | ✔️ |  |
 | window.get_active_title() | ✔️ | ✔️ |
+| window.get_window_list() | ✔️ | ✔️ |
 | window.move_to_desktop() | ✔️ |  |
 | window.resize_move() | ✔️ |  |
 | window.set_property() | ✔️ |  |
 | window.switch_desktop() | ✔️ |  |
 | window.wait_for_exist() | ✔️ |  |
-| window.wait_for_focus() | ✔️ | ✔️ |
+| window.wait_for_focus() | ✔️ |  |
 
-2 the ```switchDesktop``` and ```by_hex``` options are not supported
+² the ```switchDesktop``` and ```by_hex``` options are not supported
 
 | Engine API | X11 | Wayland |
 | -- | -- | -- |
-| Engine.create_abbreviation() | ✔️ | ✔️ |
-| Engine.create_folder() | ✔️ | ✔️ |
-| Engine.create_hotkey() | ✔️ | ✔️ |
-| Engine.create_phrase() | ✔️ | ✔️ |
-| Engine.get_folder() | ✔️ | ✔️ |
-| Engine.get_macro_arguments() | ✔️ | ✔️ |
-| Engine.get_script_arguments() | ✔️ | ✔️ |
-| Engine.get_script_keyword_arguments() | ✔️ | ✔️ |
-| Engine.get_triggered_abbreviation() | ✔️ | ✔️ |
-| Engine.remove_all_temporary() | ✔️ | ✔️ |
-| Engine.run_script() | ✔️ | ✔️ |
-| Engine.run_script_from_macro() | ✔️ | ✔️ |
-| Engine.run_system_command_from_macro() | ✔️ | ✔️ |
-| Engine.set_return_value() | ✔️ | ✔️ |
+| engine.create_abbreviation() | ✔️ | ✔️ |
+| engine.create_folder() | ✔️ | ✔️ |
+| engine.create_hotkey() | ✔️ | ✔️ |
+| engine.create_phrase() | ✔️ | ✔️ |
+| engine.get_folder() | ✔️ | ✔️ |
+| engine.get_macro_arguments() | ✔️ | ✔️ |
+| engine.get_script_arguments() | ✔️ | ✔️ |
+| engine.get_script_keyword_arguments() | ✔️ | ✔️ |
+| engine.get_triggered_abbreviation() | ✔️ | ✔️ |
+| engine.remove_all_temporary() | ✔️ | ✔️ |
+| engine.run_script() | ✔️ | ✔️ |
+| engine.run_script_from_macro() | ✔️ | ✔️ |
+| engine.run_system_command_from_macro() | ✔️ | ✔️ |
+| engine.set_return_value() | ✔️ | ✔️ |
 
 | HighLevel API | X11 | Wayland |
 | -- | -- | -- |
-| Highlevel.PatternNotFound | ✔️ | ✔️ |
-| Highlevel.visgrep() | ✔️ | ✔️ |
-| Highlevel.get_png_dim() | ✔️ | ✔️ |
-| Highlevel.mouse_move() | ✔️ | ✔️ |
-| Highlevel.mouse_rmove() | ✔️ | ✔️ |
-| Highlevel.mouse_click() | ✔️ | ✔️ |
-| Highlevel.mouse_pos() | ✔️ | ✔️ |
-| Highlevel.click_on_pat() | ✔️ | ✔️ |
-| Highlevel.move_to_pat() | ✔️ | ✔️ |
-| Highlevel.acknowledge_gnome_notification() | ✔️ | ✔️ |
+| highlevel.PatternNotFound | ✔️ |  |
+| highlevel.visgrep() | ✔️ |  |
+| highlevel.get_png_dim() | ✔️ |  |
+| highlevel.mouse_move() | ✔️ |  |
+| highlevel.mouse_rmove() | ✔️ |  |
+| highlevel.mouse_click() | ✔️ |  |
+| highlevel.mouse_pos() | ✔️ |  |
+| highlevel.click_on_pat() | ✔️ |  |
+| highlevel.move_to_pat() | ✔️ |  |
+| highlevel.acknowledge_gnome_notification() | ✔️ |  |
 
 | Common API | X11 | Wayland |
 | -- | -- | -- |
-| ColourData | ✔️ | ✔️ |
-| ColourData.from_html() | ✔️ | ✔️ |
-| ColourData.from_zenity_tuple_str() | ✔️ | ✔️ |
-| ColourData.hex_code | ✔️ | ✔️ |
-| ColourData.html_code | ✔️ | ✔️ |
-| ColourData.zenity_tuple_str | ✔️ | ✔️ |
-| DialogData | ✔️ | ✔️ |
-| DialogData.successful | ✔️ | ✔️ |
+| common.ColourData.from_html() | ✔️ | ✔️ |
+| common.ColourData.from_zenity_tuple_str() | ✔️ | ✔️ |
