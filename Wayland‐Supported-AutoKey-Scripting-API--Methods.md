@@ -7,8 +7,8 @@ The following tables list the AutoKey script API methods and indicate whether or
 | keyboard.release_key() | ✔️ | ✔️ |
 | keyboard.send_key() | ✔️ | ✔️ |
 | keyboard.send_keys() | ✔️ | ✔️ |
-| keyboard.wait_for_keyevent() | ✔️ | ✔️ |
-| keyboard.wait_for_keypress() | ✔️ | ✔️ |
+| keyboard.wait_for_keyevent() | ✔️ |  |
+| keyboard.wait_for_keypress() | ✔️ |  |
 
 | Mouse API | X11 | Wayland |
 | -- | -- | -- |
