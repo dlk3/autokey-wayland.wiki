@@ -1,4 +1,4 @@
-Wayland is designed to close the X11 security holes that allowed one application to spy on another through the desktop.  Since AutoKey depended on these security holes to do what it does, there are some limitations under Wayland.  These limitaions only apply under Wayland, however.  On X11 desktops, AutoKey continues to work as it always has.
+Wayland is designed to close the X11 security holes that allowed one application to spy on another through the desktop.  Since AutoKey depended on these security holes to do what it does, there are some limitations under Wayland.  These limitaions only apply under Wayland, however.  On X11 desktops, this version of AutoKey continues to work as it always has.
 
 ## What Works Under Wayland
 
