@@ -17,3 +17,20 @@ Wayland is designed to close the X11 security holes that allowed one application
 ## What Does Not Work Under Wayland
 
 * The "highlevel" API calls.  (They depend on xautomation which is X11-only and doesn't work in Wayland.)
+
+## Which Desktops Support Wayland
+
+Updated: February 22, 2025
+
+| Desktop / WM | Wayland Support |
+| -- | -- |
+| GNOME Shell | ✔️ Default |
+| KDE Plasma | ✔️ Stable |
+| XFCE | 🚧 Experimental |
+| Cinnamon | 🚧 Experimental |
+| MATE | 🚧 In development |
+| Sway | ✔️ Native |
+| River | ✔️ Native |
+| Hyprland | ✔️ Native |
+| Wayfire | ✔️ Native |
+| Weston | ✔️ Reference |
