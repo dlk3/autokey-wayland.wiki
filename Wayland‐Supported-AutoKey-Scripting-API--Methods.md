@@ -103,7 +103,6 @@ The following tables list the AutoKey script API methods and indicate whether or
 
 | HighLevel API | X11 | Wayland |
 | -- | -- | -- |
-| highlevel.PatternNotFound | ✔️ |  |
 | highlevel.visgrep() | ✔️ |  |
 | highlevel.get_png_dim() | ✔️ |  |
 | highlevel.mouse_move() | ✔️ |  |
