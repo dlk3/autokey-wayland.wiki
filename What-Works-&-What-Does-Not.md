@@ -6,8 +6,7 @@ Wayland is designed to close the X11 security holes that allowed one application
 * Abbreviations
 * Hotkeys
 * Scripts
-  * Some of the "mouse" move/click API calls work, some don't.  More work is needed to figure out what's usable and/or fixable and what isn't.
-  * Some of the "window" API calls work, some don't.  More work is needed to figure out what's usable and/or fixable and what isn't.
+  * Some API methods are not supported or have limitations.  See [this table](https://github.com/dlk3/autokey-wayland/wiki/Wayland%E2%80%90Supported-AutoKey-Scripting-API--Methods) for a list of what works and what does not.
 
 ## What Behaves Differently Under Wayland
 
