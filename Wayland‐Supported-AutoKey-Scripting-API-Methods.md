@@ -1,4 +1,4 @@
-The following tables list the AutoKey script API methods and indicate whether or not they are supported in the X11 and Wayland environments.  See the [API documentation](https://html-preview.github.io/?url=https://raw.githubusercontent.com/dlk3/autokey-wayland/main/doc/scripting/index.html) for information on using these methods.
+The following tables list the AutoKey script API methods and indicate whether or not they are supported in the X11 and Wayland environments.  See the [API documentation](https://dlk3.github.io/autokey-wayland.github.io/) for information on using these methods.
 
 | Keyboard API | X11 | Wayland|
 | -- | -- | -- |
