@@ -1,1 +1,0 @@
-Here is the latest [AutoKey Script API documentation](https://autokey-wayland.readthedocs.io/en/latest/api.html), generated from the code modules in this repository.  This includes the changes made to support the Wayland environment.  It's pretty rough, but it's what the AutoKey developers left us.  Maybe someday I, or someone else, will have time to clean it up.
